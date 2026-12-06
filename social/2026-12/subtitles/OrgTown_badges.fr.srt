@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:03,000
+Ouvrez l’onglet Apex Classes sur la carte Loan Application
+
+2
+00:00:03,000 --> 00:00:06,000
+Chaque référence porte un badge qui montre comment le code utilise les données
+
+3
+00:00:06,000 --> 00:00:09,500
+Passez à Flows : tous les flux qui touchent cet objet
+
+4
+00:00:09,500 --> 00:00:13,800
+Dépliez un flux pour voir chaque étape Create et Assign
+
+5
+00:00:13,800 --> 00:00:16,300
+OrgTown · Metadata Intelligence — Build the map of your org
+

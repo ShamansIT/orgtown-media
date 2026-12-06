@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:03,000
+Open the Apex Classes tab on the Loan Application card
+
+2
+00:00:03,000 --> 00:00:06,000
+Every reference gets a badge for how the code uses the data
+
+3
+00:00:06,000 --> 00:00:09,500
+Switch to Flows: every Flow that touches this object
+
+4
+00:00:09,500 --> 00:00:13,800
+Expand a Flow to see each Create and Assign step
+
+5
+00:00:13,800 --> 00:00:16,300
+OrgTown · Metadata Intelligence — Build the map of your org
+
