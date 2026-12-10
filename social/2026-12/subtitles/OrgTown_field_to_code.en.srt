@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:01,700
+The Loan Application card lists every field
+
+2
+00:00:01,700 --> 00:00:02,950
+Validation rules that use them
+
+3
+00:00:02,950 --> 00:00:04,200
+SOQL queries
+
+4
+00:00:04,200 --> 00:00:05,700
+Apex classes
+
+5
+00:00:05,700 --> 00:00:07,200
+And Flows
+
+6
+00:00:07,200 --> 00:00:11,400
+Pick a query on the SOQL tab
+
+7
+00:00:11,400 --> 00:00:13,750
+One click opens the exact line
+
+8
+00:00:13,750 --> 00:00:18,150
+Account Transaction lists each Apex line with a badge
+
+9
+00:00:18,150 --> 00:00:21,000
+Click one and land on that line in the test class
+
+10
+00:00:21,000 --> 00:00:24,400
+OrgTown | Free VS Code extension

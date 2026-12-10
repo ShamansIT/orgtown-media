@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:02,000
+Jedes Feld auf Deposit Account zeigt seinen Typ
+
+2
+00:00:02,000 --> 00:00:03,900
+Currency, Date, Percent und Picklist haben jeweils ein Symbol
+
+3
+00:00:03,900 --> 00:00:05,900
+Genauso auf Bank Branch. Text, Number, Checkbox, Phone
+
+4
+00:00:05,900 --> 00:00:07,500
+Lookups zeigen, auf welches Objekt sie verweisen
+
+5
+00:00:07,500 --> 00:00:10,900
+OrgTown | Kostenlose VS Code Erweiterung

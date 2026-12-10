@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,300
+Öffne den Tab LWC auf Loan Application
+
+2
+00:00:02,300 --> 00:00:04,150
+Klappe loanDecisionActions auf, um jede Referenz zu sehen
+
+3
+00:00:04,150 --> 00:00:07,000
+Ein Klick. Zeile 7 importiert das Feld Status__c
+
+4
+00:00:07,000 --> 00:00:10,400
+OrgTown | Kostenlose VS Code Erweiterung

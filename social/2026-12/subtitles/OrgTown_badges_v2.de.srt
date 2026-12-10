@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:03,000
+Öffne den Tab Apex Classes auf der Karte Loan Application
+
+2
+00:00:03,000 --> 00:00:06,000
+Jede Referenz trägt ein Badge, das zeigt, wie der Code die Daten nutzt
+
+3
+00:00:06,000 --> 00:00:09,500
+Wechsle zu Flows. Alle Flows, die dieses Objekt berühren
+
+4
+00:00:09,500 --> 00:00:13,800
+Klappe einen Flow auf, um jeden Create- und Assign-Schritt zu sehen
+
+5
+00:00:13,767 --> 00:00:17,167
+OrgTown | Kostenlose VS Code Erweiterung

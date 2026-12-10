@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:02,000
+Each field on Deposit Account shows its type
+
+2
+00:00:02,000 --> 00:00:03,900
+Currency, Date, Percent and Picklist each get an icon
+
+3
+00:00:03,900 --> 00:00:05,900
+Same on Bank Branch. Text, Number, Checkbox, Phone
+
+4
+00:00:05,900 --> 00:00:07,500
+Lookups show which object they point to
+
+5
+00:00:07,500 --> 00:00:10,900
+OrgTown | Free VS Code extension

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:01,700
+La tarjeta de Loan Application muestra todos los campos
+
+2
+00:00:01,700 --> 00:00:02,950
+Las reglas de validación que los usan
+
+3
+00:00:02,950 --> 00:00:04,200
+Consultas SOQL
+
+4
+00:00:04,200 --> 00:00:05,700
+Clases Apex
+
+5
+00:00:05,700 --> 00:00:07,200
+Y Flows
+
+6
+00:00:07,200 --> 00:00:11,400
+Elige una consulta en la pestaña SOQL
+
+7
+00:00:11,400 --> 00:00:13,750
+Un clic abre la línea exacta
+
+8
+00:00:13,750 --> 00:00:18,150
+Account Transaction muestra cada línea de Apex con una insignia
+
+9
+00:00:18,150 --> 00:00:21,000
+Haz clic en una y llegas a esa línea de la clase de prueba
+
+10
+00:00:21,000 --> 00:00:24,400
+OrgTown | Extensión gratuita para VS Code

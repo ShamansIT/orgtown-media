@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:03,000
+Abra a aba Apex Classes no cartão de Loan Application
+
+2
+00:00:03,000 --> 00:00:06,000
+Cada referência recebe um selo que mostra como o código usa os dados
+
+3
+00:00:06,000 --> 00:00:09,500
+Mude para Flows. Todos os fluxos que afetam este objeto
+
+4
+00:00:09,500 --> 00:00:13,800
+Expanda um fluxo para ver cada etapa Create e Assign
+
+5
+00:00:13,767 --> 00:00:17,167
+OrgTown | Extensão gratuita para VS Code

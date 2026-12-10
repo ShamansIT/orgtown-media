@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:01,700
+Die Karte Loan Application zeigt alle Felder
+
+2
+00:00:01,700 --> 00:00:02,950
+Validierungsregeln, die sie nutzen
+
+3
+00:00:02,950 --> 00:00:04,200
+SOQL Abfragen
+
+4
+00:00:04,200 --> 00:00:05,700
+Apex Klassen
+
+5
+00:00:05,700 --> 00:00:07,200
+Und Flows
+
+6
+00:00:07,200 --> 00:00:11,400
+Wähle eine Abfrage im Tab SOQL
+
+7
+00:00:11,400 --> 00:00:13,750
+Ein Klick öffnet die genaue Zeile
+
+8
+00:00:13,750 --> 00:00:18,150
+Account Transaction zeigt jede Apex Zeile mit einem Badge
+
+9
+00:00:18,150 --> 00:00:21,000
+Klick auf eine und du landest in dieser Zeile der Testklasse
+
+10
+00:00:21,000 --> 00:00:24,400
+OrgTown | Kostenlose VS Code Erweiterung

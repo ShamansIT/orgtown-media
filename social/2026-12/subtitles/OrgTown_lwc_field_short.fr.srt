@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,300
+Ouvrez l'onglet LWC de Loan Application
+
+2
+00:00:02,300 --> 00:00:04,150
+Dépliez loanDecisionActions pour voir chaque référence
+
+3
+00:00:04,150 --> 00:00:07,000
+Un clic. La ligne 7 importe le champ Status__c
+
+4
+00:00:07,000 --> 00:00:10,400
+OrgTown | Extension VS Code gratuite
